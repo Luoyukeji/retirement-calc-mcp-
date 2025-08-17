@@ -2,9 +2,10 @@
   "mcpServers": {
     "retirement-calculator": {
       "command": "python",
-      "args": ["retirement_calculator.py"],
+      "args": ["mcp_server.py"],
+      "cwd": "C:/Users/20853/Desktop/retirement-calc-mcp-",
       "env": {
-        "PYTHONPATH": "."
+        "PYTHONPATH": "C:/Users/20853/Desktop/retirement-calc-mcp-"
       }
     }
   }
