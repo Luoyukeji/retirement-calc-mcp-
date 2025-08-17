@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "retirement-calculator": {
+      "command": "python",
+      "args": ["retirement_calculator.py"],
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}
